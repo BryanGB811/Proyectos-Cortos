@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#54243d">
+  <title>Para Nicolita | Un ramo especial</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Parisienne&family=Dancing+Script:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Diseño_N.css">
+</head>
+<body>
+  <div id="sky" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="card" aria-label="Ramo de tulipanes">
+      <div class="topline"><span class="label">CON TODO MI CARIÑO</span><span class="heart">♡</span></div>
+      <header>
+        <p class="label">Una entrega especial</p>
+        <h1 id="recipient-name">Para ti, Nicolita</h1>
+        <p class="subtitle">Un detalle delicado, elegido para ti</p>
+      </header>
+      <div class="scene">
+        <div id="garden" aria-hidden="true"></div>
+        <div class="wrap left"></div><div class="wrap right"></div><div class="wrap front"></div>
+        <div class="ribbon"></div>
+        <button id="open" class="seal" type="button" aria-label="Abrir la sorpresa">♡</button>
+      </div>
+      <p class="hint">Toca las flores o abre el corazón</p>
+    </section>
+
+    <section class="side">
+      <p class="label">Para sacarte una sonrisa</p>
+      <h2><span id="typed"></span><span class="cursor"></span></h2>
+
+      <button id="amulet" class="amulet" type="button" aria-label="Encender la chispa">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#f6dfa4"/><stop offset=".5" stop-color="#b98a3e"/><stop offset="1" stop-color="#f1cf85"/>
+            </linearGradient>
+          </defs>
+          <circle class="orbit" cx="100" cy="100" r="92"/>
+          <circle class="orbit reverse" cx="100" cy="100" r="84"/>
+          <polygon class="frame" points="100,26 164,63 164,137 100,174 36,137 36,63"/>
+          <polygon class="core" points="100,40 152,70 152,130 100,160 48,130 48,70"/>
+          <path class="flame" d="M100 58 C108 82 134 92 130 119 C127 140 114 148 100 148 C84 148 70 137 70 118 C70 101 82 96 85 80 C93 87 94 96 93 103 C103 91 105 76 100 58Z"/>
+          <path class="flame inner" d="M101 100 C104 114 116 118 114 130 C112 140 106 144 100 144 C92 144 86 138 86 129 C86 119 98 113 101 100Z"/>
+        </svg>
+      </button>
+      <p id="spark-text" class="spark-text" aria-live="polite">Toca el amuleto para encender tu chispa</p>
+      <p class="signature">Un detalle sencillo, pero pensado para ti ♡</p>
+    </section>
+  </main>
+
+  <div class="overlay" id="overlay" aria-hidden="true">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-flower">🌷</div>
+      <h2 id="modal-title">Estos tulipanes son para ti</h2>
+      <p>Nicolita, preparé este pequeño ramo pensando en ti. Que sus colores te recuerden lo especial que eres, que la vida es mejor cuando sonries y que siempre vales la pena!!</p>
+      <button id="close" type="button">¡Thank you!</button>
+      <p class="frase-mini">
+        Si quieres eliges,
+        <a href="https://floreriakatty.com/arreglos/shop.php?id=38&gad_source=1&gad_campaignid=20228739987&gbraid=0AAAAADRckRWZfRCwqecuftqCWBSPG2DkA&gclid=EAIaIQobChMIld2Kuv7QmAMV3kFIAB37UgFVEAAYASAAEgLjjvD_BwE" target="_blank" rel="noopener noreferrer">del catalogo</a>
+        y
+        <a href="https://wa.me/51991536865?text=Quiero%20uno%20para%20ma%C3%B1ana" target="_blank" rel="noopener noreferrer">me escribes.</a>
+    </p>
+    </section>
+  </div>
+
+  <script src="Animacion_N.js"></script>
+</body>
+</html>
